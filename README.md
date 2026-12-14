@@ -22,8 +22,8 @@
 <details>
 <summary><b>Tech stack</b></summary>
 
-- **ML:** PyTorch, scikit-learn, Hugging Face Transformers, Sentence Transformers, PEFT, LoRA.
-- **APIs & demos:** FastAPI, Pydantic, Uvicorn, REST API, HTTPX, Gradio.
-- **Development & delivery:** Python, Java, Docker, Git, GitHub Actions, pytest.
+- **ML:** PyTorch, scikit-learn, Hugging Face Transformers, Sentence Transformers, PEFT, LoRA
+- **APIs:** FastAPI, Pydantic, Uvicorn, REST API, HTTPX
+- **Development & delivery:** Python, Java, Docker, Git, GitHub Actions, pytest
 
 </details>
