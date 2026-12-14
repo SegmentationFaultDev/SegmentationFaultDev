@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Evgeniy Ziganshin</h1>
-<p align="center">Backend developer exploring applied machine learning</p>
+<p align="center">Developer exploring applied machine learning</p>
 
-- Backend development experience at **Yandex 360**, working with Java services.
+- Java development experience at **Yandex 360**.
 - MSc student in **Mathematics and Computer Science** at **Ural Federal University**.
 - BSc in **Fundamental Informatics and Information Technologies**, **South Ural State University**, 2022–2026.
 - **NERC ICPC 2025 – Diploma of the III degree.**
@@ -14,7 +14,7 @@ The Python and ML tools below are used in my three portfolio projects.
 | Area | Technologies |
 | --- | --- |
 | Languages | Python, Java |
-| Backend & HTTP | FastAPI, Pydantic, Uvicorn, REST API, HTTPX, Requests |
+| APIs & HTTP | FastAPI, Pydantic, Uvicorn, REST API, HTTPX, Requests |
 | Machine learning | PyTorch, scikit-learn, Hugging Face Transformers, Sentence Transformers, PEFT |
 | Models & adaptation | MiniLM / BERT, CLIP, Qwen2.5, LoRA, contrastive learning, TF-IDF, logistic regression |
 | Language modeling | BPE tokenization, RoPE, causal attention, KV-cache, Hugging Face Tokenizers |
