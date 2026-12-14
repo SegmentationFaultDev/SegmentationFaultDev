@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Evgeniy Ziganshin</h1>
+<h1 align="center">Hi, I'm Evgeniy</h1>
 
 - 💻 Java development experience at **Yandex 360**.
 - 🎓 MSc student in **Mathematics and Computer Science**, **Ural Federal University**.
