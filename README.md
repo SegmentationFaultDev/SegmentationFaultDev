@@ -1,38 +1,38 @@
 <h1 align="center">Hi, I'm Evgeniy Ziganshin</h1>
-<p align="center">Developer exploring applied machine learning</p>
 
-- Java development experience at **Yandex 360**.
-- MSc student in **Mathematics and Computer Science** at **Ural Federal University**.
-- BSc in **Fundamental Informatics and Information Technologies**, **South Ural State University**, 2022–2026.
-- **NERC ICPC 2025 – Diploma of the III degree.**
-- **English – B2 (Upper-Intermediate).**
+- 💻 Java development experience at **Yandex 360**.
+- 🎓 MSc student in **Mathematics and Computer Science**, **Ural Federal University**.
+- 🌱 BSc, **South Ural State University**'26 – Fundamental Informatics and Information Technologies.
+- 🏆 **NERC ICPC 2025 – Diploma of the III degree.**
+- 🌍 **English – B2 (Upper-Intermediate).**
+- 📫 [Telegram](https://t.me/Evgeniy20041) · [Email](mailto:evgeniy.ziganshin.04@mail.ru)
 
-## Tech stack
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,pytorch,fastapi,docker,githubactions,git&amp;theme=dark" alt="Java, Python, PyTorch, FastAPI, Docker, GitHub Actions and Git" height="40" />
+</p>
 
-The Python and ML tools below are used in my three portfolio projects.
+<p align="center">
+  <img src="assets/coding-penguin.png" alt="A cheerful penguin writing code" width="300" />
+</p>
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, Java |
-| APIs & HTTP | FastAPI, Pydantic, Uvicorn, REST API, HTTPX, Requests |
-| Machine learning | PyTorch, scikit-learn, Hugging Face Transformers, Sentence Transformers, PEFT |
-| Models & adaptation | MiniLM / BERT, CLIP, Qwen2.5, LoRA, contrastive learning, TF-IDF, logistic regression |
-| Language modeling | BPE tokenization, RoPE, causal attention, KV-cache, Hugging Face Tokenizers |
-| Vector search | FAISS, cosine similarity |
-| Data & artifacts | NumPy, pandas, PyArrow / Parquet, Pillow, joblib, Hugging Face Hub |
-| Interactive demos | Gradio |
-| Development & delivery | Docker, Git, GitHub Actions, uv, pytest, Ruff |
+<details>
+<summary><b>ML projects</b></summary>
 
-## Portfolio projects
+- **Support Router** – banking intent classification with MiniLM, a TF-IDF baseline and manual review for uncertain predictions.
+- **Product Lens** – image retrieval with CLIP, a trained contrastive projection and FAISS; evaluated on transformed catalog photos.
+- **Russian LM Lab** – a small GPT trained from scratch and a separate LoRA experiment with Qwen2.5.
 
-Three reproducible learning projects with demos, API endpoints, baseline comparisons, error analysis, Docker and CI. The repositories are currently private.
+The three repositories are currently private. Each project includes a demo, API, evaluation, Docker and CI.
 
-| Project | What it does | Implementation |
-| --- | --- | --- |
-| **Support Router** | Classifies English banking requests into 77 intents and routes uncertain predictions to manual review. | Frozen MiniLM embeddings with a trained classifier; TF-IDF baseline; validation-based confidence threshold and explicit queue rules. |
-| **Product Lens** | Retrieves ten visually similar catalog products from an image. | Frozen CLIP, a trained contrastive projection and a FAISS index. The pilot evaluation uses transformed catalog photos. |
-| **Russian LM Lab** | Explores language modeling from scratch and adaptation of a pretrained model. | A small GPT trained from random initialization with BPE, RoPE and KV-cache; a separate LoRA experiment on Qwen2.5-0.5B-Instruct. |
+</details>
 
-## Contact
+<details>
+<summary><b>Full stack</b></summary>
 
-[Telegram](https://t.me/Evgeniy20041) · [Email](mailto:evgeniy.ziganshin.04@mail.ru)
+- **ML:** PyTorch, scikit-learn, Hugging Face Transformers, Sentence Transformers, PEFT, MiniLM / BERT, CLIP, Qwen2.5, LoRA, contrastive learning, TF-IDF, logistic regression.
+- **Language modeling:** Hugging Face Tokenizers, BPE, RoPE, causal attention, KV-cache.
+- **APIs & demos:** FastAPI, Pydantic, Uvicorn, REST API, HTTPX, Requests, Gradio.
+- **Data & retrieval:** NumPy, pandas, PyArrow / Parquet, Pillow, joblib, Hugging Face Hub, FAISS, cosine similarity.
+- **Development & delivery:** Python, Java, Docker, Git, GitHub Actions, uv, pytest, Ruff.
+
+</details>
