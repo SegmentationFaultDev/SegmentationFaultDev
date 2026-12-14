@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Evgeniy</h1>
 
-- 💻 Java development experience at **Yandex**.
-- 🎓 MSc student in **Mathematics and Computer Science**, **Ural Federal University**.
+- 💻 Java development experience at **Yandex**
+- 🎓 MSc student in **Mathematics and Computer Science**, **Ural Federal University**
 - 🥉 **NERC ICPC 2025 – Diploma of the III degree**
-- 🌍 **English – B2 (Upper-Intermediate).**
+- 🌍 **English – B2 (Upper-Intermediate)**
 - 📫 [Email](mailto:evgeniy.ziganshin.04@mail.ru)
 
 <p>
