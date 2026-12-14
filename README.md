@@ -17,8 +17,6 @@
 - **Product Lens** – image retrieval with CLIP, a trained contrastive projection and FAISS; evaluated on transformed catalog photos.
 - **Russian LM Lab** – a small GPT trained from scratch and a separate LoRA experiment with Qwen2.5.
 
-The three repositories are currently private. Each project includes a demo, API, evaluation, Docker and CI.
-
 </details>
 
 <details>
