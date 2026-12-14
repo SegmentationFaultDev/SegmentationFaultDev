@@ -7,7 +7,7 @@
 - 📫 [Email](mailto:evgeniy.ziganshin.04@mail.ru)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,pytorch,fastapi,docker,git&amp;theme=dark" alt="Java, Python, PyTorch, FastAPI, Docker and Git" height="40" />
+  <img src="https://skillicons.dev/icons?i=java,python,pytorch,fastapi,docker,postgres,kafka,grafana&amp;theme=dark" alt="Java, Python, PyTorch, FastAPI, Docker, PostgreSQL, Kafka and Grafana" height="40" />
 </p>
 
 <details>
