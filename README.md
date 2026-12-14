@@ -4,7 +4,7 @@
 - 🎓 MSc student in **Mathematics and Computer Science**, **Ural Federal University**.
 - 🏆 **NERC ICPC 2025 – Diploma of the III degree.**
 - 🌍 **English – B2 (Upper-Intermediate).**
-- 📫 [Telegram](https://t.me/Evgeniy20041) · [Email](mailto:evgeniy.ziganshin.04@mail.ru)
+- 📫 [Email](mailto:evgeniy.ziganshin.04@mail.ru)
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,pytorch,fastapi,docker,githubactions,git&amp;theme=dark" alt="Java, Python, PyTorch, FastAPI, Docker, GitHub Actions and Git" height="40" />
