@@ -7,11 +7,7 @@
 - 📫 [Email](mailto:evgeniy.ziganshin.04@mail.ru)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,pytorch,fastapi,docker,githubactions,git&amp;theme=dark" alt="Java, Python, PyTorch, FastAPI, Docker, GitHub Actions and Git" height="40" />
-</p>
-
-<p align="center">
-  <img src="assets/coding-penguin.png" alt="A cheerful penguin writing code" width="300" />
+  <img src="https://skillicons.dev/icons?i=java,python,pytorch,fastapi,docker,git&amp;theme=dark" alt="Java, Python, PyTorch, FastAPI, Docker and Git" height="40" />
 </p>
 
 <details>
@@ -26,12 +22,10 @@ The three repositories are currently private. Each project includes a demo, API,
 </details>
 
 <details>
-<summary><b>Full stack</b></summary>
+<summary><b>Tech stack</b></summary>
 
-- **ML:** PyTorch, scikit-learn, Hugging Face Transformers, Sentence Transformers, PEFT, MiniLM / BERT, CLIP, Qwen2.5, LoRA, contrastive learning, TF-IDF, logistic regression.
-- **Language modeling:** Hugging Face Tokenizers, BPE, RoPE, causal attention, KV-cache.
-- **APIs & demos:** FastAPI, Pydantic, Uvicorn, REST API, HTTPX, Requests, Gradio.
-- **Data & retrieval:** NumPy, pandas, PyArrow / Parquet, Pillow, joblib, Hugging Face Hub, FAISS, cosine similarity.
-- **Development & delivery:** Python, Java, Docker, Git, GitHub Actions, uv, pytest, Ruff.
+- **ML:** PyTorch, scikit-learn, Hugging Face Transformers, Sentence Transformers, PEFT, LoRA.
+- **APIs & demos:** FastAPI, Pydantic, Uvicorn, REST API, HTTPX, Gradio.
+- **Development & delivery:** Python, Java, Docker, Git, GitHub Actions, pytest.
 
 </details>
