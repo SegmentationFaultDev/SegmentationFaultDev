@@ -2,7 +2,6 @@
 
 - 💻 Java development experience at **Yandex 360**.
 - 🎓 MSc student in **Mathematics and Computer Science**, **Ural Federal University**.
-- 🌱 BSc, **South Ural State University**'26 – Fundamental Informatics and Information Technologies.
 - 🏆 **NERC ICPC 2025 – Diploma of the III degree.**
 - 🌍 **English – B2 (Upper-Intermediate).**
 - 📫 [Telegram](https://t.me/Evgeniy20041) · [Email](mailto:evgeniy.ziganshin.04@mail.ru)
